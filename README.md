@@ -275,7 +275,7 @@ cancelled
 ```sql
 SELECT *
 FROM passengers
-WHERE passport_number = '4510123456';
+WHERE passport_number = '4510 123456';
 ```
 
 Запрос ищет пассажира по номеру паспорта.
@@ -286,7 +286,7 @@ WHERE passport_number = '4510123456';
 
 ```sql
 INSERT INTO airports (code, name, city, country)
-VALUES ('AER', 'Сочи', 'Сочи', 'Россия');
+VALUES ('KGD', 'Храброво', 'Калининград', 'Россия');
 ```
 
 Запрос добавляет новый аэропорт в справочник аэропортов.
@@ -439,17 +439,6 @@ WHERE id = 1;
 ```
 
 Запрос отменяет бронирование без удаления записи из базы.
-
----
-
-## 20. Удаление пассажира
-
-```sql
-DELETE FROM passengers
-WHERE id = 5;
-```
-
-Запрос удаляет пассажира.
 
 ## Представления
 
